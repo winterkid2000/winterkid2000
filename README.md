@@ -31,6 +31,7 @@ Then I try it anyway.
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge\&logo=kotlin\&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-F89820?style=for-the-badge\&logo=openjdk\&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge\&logo=mathworks\&logoColor=white)
+![Rust](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge\&logo=rust\&logoColor=white)
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white)
